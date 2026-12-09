@@ -1,4 +1,4 @@
-// Page counts. OFF until the operator decides.
+// Page counts. ON since 2026-12-09 (the operator's decision), pages and sources.
 //
 // Counting here means: this script reads the page address (and, for sources, the referrer) in the visitor's browser
 // and has the browser send it. § 25 TDDDG ties such access to consent unless it is strictly necessary for the page,
@@ -9,7 +9,7 @@
 //   "pages_and_sources"  also the referring site's name (worked out here; the full address never leaves the
 //                        browser) or a ?ref= campaign tag
 // No cookie, no storage, no ID, ever. The server keeps day counts only.
-const MODE = "off";             // "off" | "pages" | "pages_and_sources"
+const MODE = "pages_and_sources";             // "off" | "pages" | "pages_and_sources"
 const API = "https://jarvquant-api.onrender.com/v";
 
 function source() {

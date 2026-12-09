@@ -4,7 +4,7 @@
     python tools/site_check.py
 
 What it checks (owner rules for the partner area and the legal pages):
-  telemetry   count.js stays "off"; no sendBeacon outside count.js, no /partner/click, no ref.js, no analytics or
+  telemetry   count.js counts pages and sources at most; no sendBeacon outside count.js, no /partner/click, no ref.js, no analytics or
               third-party script (two known ones are listed in ALLOWED_SCRIPTS and reported as notes)
   claims      no rate in any JSON-LD block, no "12 %" standard commission claim, none of the old thresholds or
               rates of the first partner page, no "guaranteed income" wording
@@ -73,8 +73,8 @@ def line_of(text: str, pos: int) -> int:
 
 def check_telemetry(rel: str, text: str) -> None:
     if rel == "count.js":
-        if not re.search(r'const\s+MODE\s*=\s*"off"\s*;', text):
-            fail(rel, 'count.js is not switched off (const MODE = "off" expected)')
+        if not re.search(r'const\s+MODE\s*=\s*"(?:off|pages|pages_and_sources)"\s*;', text):
+            fail(rel, 'count.js MODE must be "off", "pages" or "pages_and_sources" (owner decision 2026-12-09)')
         return
     for pat, why in [(r"sendBeacon", "sendBeacon"), (r"/partner/click", "the old /partner/click beacon"),
                      (r"\bref\.js\b", "ref.js"), (r"google-analytics|googletagmanager|gtag\(|plausible|matomo|hotjar|"
