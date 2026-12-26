@@ -4,7 +4,7 @@
 // To remove it: delete this file, sale.css and their two lines in index.html.
 const START = Date.UTC(2026, 11, 27, 23, 0);  // 28 December 2026, 00:00 in Germany (CET)
 const END = Date.UTC(2027, 0, 3, 23, 0);      // 4 January 2027, 00:00 in Germany (CET)
-const CODE = "YEAREND35";
+const CODE = "Y27JQ35";
 // 35 % off the list price, rounded the way Stripe rounds the discount
 const PRICES = [["plan.pro.name", "€25.99"], ["plan.elite.name", "€51.99"], ["addon.name", "€19.49"]];
 
