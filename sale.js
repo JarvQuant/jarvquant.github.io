@@ -2,7 +2,7 @@
 // It switches itself on and off by the two times below; outside of them nothing is added to the page.
 // The discount itself is a coupon and promotion code at Stripe with the same end, percentage and duration.
 // To remove it: delete this file, sale.css and their two lines in index.html.
-const START = Date.UTC(2026, 11, 27, 23, 0);  // 28 December 2026, 00:00 in Germany (CET)
+const START = Date.UTC(2026, 11, 25, 23, 0);  // 26 December 2026, 00:00 in Germany (CET)
 const END = Date.UTC(2027, 0, 3, 23, 0);      // 4 January 2027, 00:00 in Germany (CET)
 const CODE = "Y27JQ35";
 // 35 % off the list price, rounded the way Stripe rounds the discount
