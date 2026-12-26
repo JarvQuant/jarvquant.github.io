@@ -1,0 +1,33 @@
+/* Year-End Sale 2026 (sale.js). Remove together with sale.js. */
+.sale-bar { display: flex; align-items: center; justify-content: center; gap: 10px; height: 38px; padding: 0 16px; background: var(--accent); color: var(--accent-ink); font-size: 14px; font-weight: 550; white-space: nowrap; }
+.sale-bar:hover { background: var(--accent-hover); }
+.sale-bar:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: -4px; }
+.sale-code { padding: 2px 8px; border-radius: 5px; background: var(--accent-ink); color: var(--accent); font-family: var(--mono); font-size: 12.5px; font-weight: 600; }
+.sale-more { text-decoration: underline; text-underline-offset: 3px; }
+.sale-on .hero { padding-top: 150px; }
+.sale-on .section { scroll-margin-top: 38px; }
+.sale-on .loop-stage { top: 128px; height: min(560px, calc(100vh - 164px)); }
+.sale-box { max-width: 720px; margin: -24px auto 40px; padding: 24px 28px; border: 1px solid rgba(51,198,227,.55); border-radius: 14px; background: var(--accent-soft); text-align: center; }
+.sale-box h3 { margin: 0; font-size: 20px; font-weight: 650; letter-spacing: -0.02em; text-wrap: balance; }
+.sale-how { margin: 8px 0 0; color: var(--text-2); font-size: 15px; text-wrap: pretty; }
+.sale-row { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 16px; }
+.sale-big { padding: 8px 16px; border: 1px dashed var(--accent); border-radius: var(--radius-sm); color: var(--accent); font-family: var(--mono); font-size: 17px; font-weight: 600; letter-spacing: .04em; }
+.sale-row .btn { height: 40px; }
+.sale-terms { margin: 16px 0 0; color: var(--text-2); font-size: 13px; line-height: 1.55; text-wrap: pretty; }
+.sale-line { margin-top: 10px; color: var(--accent); font-size: 14px; font-weight: 550; }
+.extra .sale-line { grid-column: 1 / -1; margin-top: 4px; }
+@media (max-width: 900px) {
+  .sale-on .header.menu-open .nav { top: 102px; }
+  .sale-on .loop-stage { top: 110px; height: 330px; }
+}
+@media (max-width: 760px) { .sale-more { display: none; } }
+@media (max-width: 600px) {
+  .sale-bar { gap: 6px; height: 52px; padding: 0 12px; flex-wrap: wrap; align-content: center; row-gap: 2px; font-size: 13px; }
+  .sale-bar > span:first-child { flex: 1 0 100%; text-align: center; }
+  .sale-code { padding: 1px 6px; font-size: 12px; }
+  .sale-on .header.menu-open .nav { top: 116px; }
+  .sale-on .section { scroll-margin-top: 52px; }
+  .sale-on .loop-stage { top: 124px; }
+  .sale-box { padding: 20px 16px; }
+}
+@media (max-width: 350px) { .sale-bar { font-size: 11.5px; } }
